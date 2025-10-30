@@ -1,6 +1,6 @@
 import React from "react";
 import "./App.css";
-import PincodeSearch from "./components/PincodeSearch";
+import PincodeSearch from "./Components/PincodeSearch";
 
 export default function App() {
   return (
