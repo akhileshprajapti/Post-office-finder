@@ -80,7 +80,7 @@ export default function PincodeSearch() {
         <input
           type="text"
           value={pincode}
-          placeholder="Enter Pincode (e.g., 110001)"
+          placeholder="Enter Pincode to find Post office (e.g., 110001)"
           onChange={(e) => setPincode(e.target.value)}
         />
         <button onClick={() => searchPincode()} disabled={loading}>
